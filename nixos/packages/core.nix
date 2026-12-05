@@ -51,5 +51,6 @@
     ols
     rustup
     python3
+    wineWow64Packages.stable
   ];
 }

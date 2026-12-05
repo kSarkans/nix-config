@@ -24,6 +24,12 @@
           style = "Bold Italic";
         };
       };
+      window = {
+        dimensions = {
+          columns = 94;
+          lines = 28;
+        };
+      };
     };
   };
 }
