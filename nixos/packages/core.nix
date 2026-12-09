@@ -20,11 +20,13 @@
     shellAliases = {
       ll = "ls -lh --group-directories-first";
       la = "ls -lha --group-directories-first";
-      fch = "fastfetch";
+      ff = "fastfetch";
       cls = "clear && fastfetch";
     };
   };
   users.defaultUserShell = pkgs.zsh;
+
+  services.gnome.gnome-keyring.enable = true;
 
   services.flatpak.enable = true;
   programs.appimage = {
@@ -52,5 +54,9 @@
     rustup
     python3
     wineWow64Packages.stable
+
+    (ffmpeg-full.override {
+      withUnfree = true;
+    })
   ];
 }

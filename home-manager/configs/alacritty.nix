@@ -26,8 +26,8 @@
       };
       window = {
         dimensions = {
-          columns = 94;
-          lines = 28;
+          columns = 100;
+          lines = 30;
         };
       };
     };
