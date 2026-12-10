@@ -1,6 +1,10 @@
 { ... }:
 
 {
+  nix.settings.experimental-features = [
+    "nix-command"
+  ];
+
   networking.networkmanager.enable = true;
 
   i18n.defaultLocale = "ru_RU.UTF-8";

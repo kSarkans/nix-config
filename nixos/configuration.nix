@@ -4,10 +4,10 @@
   imports = [
     ./hardware-configuration.nix
 
-    ./host/host.nix
-    ./host/users.nix
-    ./host/basic.nix
-    ./host/fonts.nix
+    ./system/host.nix
+    ./system/users.nix
+    ./system/basic.nix
+    ./system/fonts.nix
 
     ./packages/core.nix
     ./packages/look-and-feel.nix
