@@ -1,6 +1,4 @@
-# Configure specific machine
-
-{ config, ... }:
+{ config, pkgs, ... }:
 
 {
   # Use the systemd-boot EFI boot loader.
@@ -13,11 +11,11 @@
   # Configure garbage collector
   nix.gc = {
     automatic = true;
-    dates = "weekly";
-    options = "--delete-older-than 14d";
+    dates = "daily";
+    options = "--delete-older-than 7d";
   };
 
-  # Configure graphics.
+  # Configure graphics + NVIDIA.
   services.xserver.videoDrivers = [ "nvidia" ];
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true;

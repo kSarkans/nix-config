@@ -1,5 +1,4 @@
-hardware-configuration.nix
-system-state.nix
-host/*
-!host/example.nix
-desktop/current.nix
+/hardware-configuration.nix
+/system-state.nix
+/system/host.nix
+/private.nix

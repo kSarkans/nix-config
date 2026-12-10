@@ -4,9 +4,7 @@
   programs.git = {
     enable = true;
     settings = {
-      user = {
-        name = "kSarkans";
-      };
+      user.name = "kSarkans";
       init.defaultBranch = "trunk";
     };
   };
