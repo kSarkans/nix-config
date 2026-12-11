@@ -47,10 +47,13 @@
     kitty
     cloc # count lines of code
     zed-editor
+    helix
+    lldb
     chromium
     telegram-desktop
     yandex-music
     rocketchat-desktop
     valgrind
+    kdePackages.kdenlive
   ];
 }

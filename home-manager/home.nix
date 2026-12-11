@@ -55,6 +55,7 @@
     ./configs/git.nix
     ./configs/alacritty.nix
     ./configs/fastfetch.nix
+    ./configs/kvantum.nix
   ];
 
   # Home Manager is pretty good at managing dotfiles. The primary way to manage
